@@ -24,6 +24,7 @@
 <script lang="ts">
 import { defineComponent, ref, onMounted, PropType } from 'vue';
 import { VxeTableInstance } from 'vxe-table';
+import 'vxe-table/lib/style.css';
 
 export default defineComponent({
   name: 'BasicTable',
