@@ -8,8 +8,8 @@
 
 <script lang="ts">
 import { defineComponent } from 'vue';
-import { BasicTable, useTable } from '/@/components/Table';
-import { getOrderList, deleteOrder } from '/@/api/order';
+import { BasicTable, useTable } from '#/components/Table';
+import { getOrderList, deleteOrder } from '#/api/order';
 import { columns } from './data';
 
 export default defineComponent({
