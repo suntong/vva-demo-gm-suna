@@ -11,7 +11,7 @@ const routes: RouteRecordRaw[] = [
       {
         path: 'product',
         name: 'ProductDemo',
-        component: () => import('/@/views/demo/product/index.vue'),
+        component: () => import('#/views/demo/product/index.vue'),
         meta: {
           title: 'Product Management',
         },
@@ -19,7 +19,7 @@ const routes: RouteRecordRaw[] = [
       {
         path: 'order',
         name: 'OrderDemo',
-        component: () => import('/@/views/demo/order/index.vue'),
+        component: () => import('#/views/demo/order/index.vue'),
         meta: {
           title: 'Order Management',
         },

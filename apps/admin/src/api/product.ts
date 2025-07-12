@@ -1,4 +1,4 @@
-import { defHttp } from "/@/utils/http/axios";
+import { requestClient as defHttp } from './request';
 import { ProductItem } from "./model/productModel";
 export function getProductList() {
   return defHttp.get<{ items: ProductItem[] }>({ url: "/mock/productCatalog.json" });
