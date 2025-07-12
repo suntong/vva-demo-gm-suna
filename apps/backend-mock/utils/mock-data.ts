@@ -171,9 +171,39 @@ const createDemosMenus = (role: 'admin' | 'super' | 'user') => {
   ];
 };
 
+const demoMenus = [
+  {
+    path: '/demo',
+    name: 'Demo',
+    meta: {
+      title: 'Demo',
+      icon: 'ic:baseline-view-in-ar',
+      order: 1000,
+    },
+    children: [
+      {
+        path: 'product',
+        name: 'ProductDemo',
+        component: '/demo/product/index',
+        meta: {
+          title: 'Product Management',
+        },
+      },
+      {
+        path: 'order',
+        name: 'OrderDemo',
+        component: '/demo/order/index',
+        meta: {
+          title: 'Order Management',
+        },
+      },
+    ],
+  },
+];
+
 export const MOCK_MENUS = [
   {
-    menus: [...dashboardMenus, ...createDemosMenus('super')],
+    menus: [...dashboardMenus, ...createDemosMenus('super'), ...demoMenus],
     username: 'vben',
   },
   {
@@ -377,6 +407,44 @@ export const MOCK_MENU_LIST = [
     path: '/about',
   },
 ];
+
+export const MOCK_PRODUCT_CATALOG = {
+  items: [
+    {
+      id: 1,
+      name: 'Ultra HD Smart TV',
+      category: 'Electronics',
+      description: '65-inch 4K Smart TV with HDR',
+      price: 899.99,
+      stock: 45,
+      manufacturer: 'TechVision',
+      createdAt: '2025-01-15',
+      updatedAt: '2025-06-20',
+    },
+    {
+      id: 2,
+      name: 'Wireless Bluetooth Headphones',
+      category: 'Electronics',
+      description: 'Noise cancelling headphones with 30hr battery',
+      price: 199.99,
+      stock: 120,
+      manufacturer: 'SoundMaster',
+      createdAt: '2025-02-10',
+      updatedAt: '2025-06-18',
+    },
+    {
+      id: 3,
+      name: 'Ergonomic Office Chair',
+      category: 'Furniture',
+      description: 'Adjustable chair with lumbar support',
+      price: 249.99,
+      stock: 32,
+      manufacturer: 'ComfortPlus',
+      createdAt: '2025-03-05',
+      updatedAt: '2025-06-15',
+    },
+  ],
+};
 
 export function getMenuIds(menus: any[]) {
   const ids: number[] = [];
