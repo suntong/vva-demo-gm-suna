@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "productId": 1,
+      "quantity": 2,
+      "orderDate": "2025-06-25",
+      "customerName": "John Doe",
+      "customerEmail": "john@example.com",
+      "shippingAddress": "123 Main St, New York, NY",
+      "status": "Pending",
+      "totalAmount": 1799.98
+    },
+    {
+      "id": 2,
+      "productId": 2,
+      "quantity": 5,
+      "orderDate": "2025-06-26",
+      "customerName": "Jane Smith",
+      "customerEmail": "jane@example.com",
+      "shippingAddress": "456 Elm St, Los Angeles, CA",
+      "status": "Shipped",
+      "totalAmount": 999.95
+    },
+    {
+      "id": 3,
+      "productId": 3,
+      "quantity": 1,
+      "orderDate": "2025-06-27",
+      "customerName": "Bob Johnson",
+      "customerEmail": "bob@example.com",
+      "shippingAddress": "789 Oak St, Chicago, IL",
+      "status": "Delivered",
+      "totalAmount": 249.99
+    }
+  ]
+}
